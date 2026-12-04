@@ -1,13 +1,19 @@
 # GitHub Learning
 
-## About
-This is my first GitHub project.
+## About Me
+I am learning Git and GitHub.
 
-## Goals
-- Learn GitHub
-- Learn Git
-- Understand repositories
-- Practice collaboration
+## Skills
+- Python
+- SQL
+- Data Analysis
+- GitHub
 
-## Author
-Tamer
+## My Goals
+1. Learn Git
+2. Learn GitHub
+3. Build Projects
+4. Work with Teams
+
+## First Project
+My first GitHub repository.
